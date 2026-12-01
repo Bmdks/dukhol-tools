@@ -22,4 +22,4 @@ add('xref\n0 '+(total+1)+'\n0000000000 65535 f \n');
 for(let n=1;n<=total;n++)add(String(offs[n]).padStart(10,'0')+' 00000 n \n');
 add('trailer\n<< /Size '+(total+1)+' /Root 1 0 R >>\nstartxref\n'+xr+'\n%%EOF');
 const blob=new Blob(parts,{type:'application/pdf'});const a=document.getElementById('dl');a.href=URL.createObjectURL(blob);a.style.display='inline-block';o.textContent=T('pages_done',{n:N})};
-</script></body></html>
+</script><script data-goatcounter="https://dukhol.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
